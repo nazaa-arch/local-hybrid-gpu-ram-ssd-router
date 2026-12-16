@@ -1,0 +1,24 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "local-hybrid-gpu-ram-ssd-router"
+version = "0.1.0"
+description = "Python CLI & FastAPI wrapper benchmarking and routing large local LLM inference across hybrid GPU+RAM+SSD tiers."
+readme = "README.md"
+license = { text = "MIT" }
+requires-python = ">=3.10"
+dependencies = []
+
+[project.optional-dependencies]
+fastapi = [
+    "fastapi>=0.115.0",
+    "uvicorn>=0.30.0",
+]
+
+[project.scripts]
+hybrid-router = "hybrid_router.cli:main"
+
+[tool.setuptools.packages.find]
+include = ["hybrid_router*"]
