@@ -1,5 +1,7 @@
 # Local Hybrid GPU+RAM+SSD Inference Wrapper & Router
 
+[![CI](https://github.com/nazaa-arch/local-hybrid-gpu-ram-ssd-router/actions/workflows/ci.yml/badge.svg)](https://github.com/nazaa-arch/local-hybrid-gpu-ram-ssd-router/actions/workflows/ci.yml) ![Update](https://img.shields.io/badge/label-update%20%7C%202026--12--19-2ea44f) ![License: MIT](https://img.shields.io/badge/license-MIT-blue.svg)
+
 A lightweight, zero-dependency Python CLI, planning library, and FastAPI/HTTP wrapper for **benchmarking, placing, and routing large local LLM inference across hybrid GPU VRAM, system RAM, and NVMe SSD (`mmap`) tiers** on consumer hardware.
 
 ## Why This Exists
