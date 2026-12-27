@@ -4,7 +4,7 @@ build-backend = "setuptools.build_meta"
 
 [project]
 name = "local-hybrid-gpu-ram-ssd-router"
-version = "0.1.0"
+version = "1.0.0"
 description = "Python CLI & FastAPI wrapper benchmarking and routing large local LLM inference across hybrid GPU+RAM+SSD tiers."
 readme = "README.md"
 license = { text = "MIT" }
